@@ -1,8 +1,16 @@
 # Website for the Magic Stories app / Сайт приложения «Волшебные истории»
 
-Публичный сайт размещается через GitHub Pages:
+Основной публичный сайт приложения размещается через GitHub Pages в репозитории
+[`raccoon-app-labs/raccoon-app-labs.github.io`](https://github.com/raccoon-app-labs/raccoon-app-labs.github.io):
 
-- https://enotessa.github.io/volshebnye-istorii-site/
+- Приложение: https://raccoon-app-labs.github.io/apps/magical-stories/
+- Правовые документы: https://raccoon-app-labs.github.io/apps/magical-stories/legal/
+
+Этот каталог — локальный экспорт документов для переноса в `apps/magical-stories/legal/`
+основного репозитория. Сам по себе экспорт не является публикацией; его `index.html` /
+`index-ru.html` служат локальной витриной и не должны подменять главную страницу
+действующего сайта приложения. Ссылки логотипа и «На главную» в правовых страницах
+ведут на основной адрес приложения; экспортные `index*` в `/legal/` не переносятся.
 
 English is the default language. Every page has an English URL and a matching Russian version with the `-ru` suffix. The language switch keeps visitors in the same section.
 
@@ -24,7 +32,12 @@ English is the default language. Every page has an English URL and a matching Ru
 
 ## Публикация
 
-GitHub Pages публикует содержимое ветки `main` из корня репозитория. После изменения правовых документов необходимо также обновить `TERMS_VERSION` в платёжном backend, если новые условия требуют повторного согласия пользователя.
+Для публикации перенесите правовые HTML-страницы и `legal.css` в
+`apps/magical-stories/legal/` репозитория `raccoon-app-labs/raccoon-app-labs.github.io`,
+проверьте ссылки в действующей витрине и платёжном интерфейсе и выполните его штатную
+публикацию. Размещение файлов только в этом локальном экспорте сайт не обновляет.
+После изменения правовых документов необходимо также обновить `TERMS_VERSION`
+в платёжном backend, если новые условия требуют повторного согласия пользователя.
 
 Секретные ключи платёжных, облачных и почтовых сервисов в этот репозиторий не добавляются.
 
